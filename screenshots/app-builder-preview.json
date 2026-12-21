@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Vice Coast",
+      "hasCanvas": false,
+      "bodyTextLen": 206,
+      "bodyTextHash": "58631043ec7c6af3fd2b13e845e0b43f8964ba6e1bcd9f65ff1788def139c5c0",
+      "bodyTextPrefix": "VICE COAST Offene Küstenstadt. Nur ein Benutzername — kein Passw",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Vice Coast",
+      "hasCanvas": false,
+      "bodyTextLen": 206,
+      "bodyTextHash": "58631043ec7c6af3fd2b13e845e0b43f8964ba6e1bcd9f65ff1788def139c5c0",
+      "bodyTextPrefix": "VICE COAST Offene Küstenstadt. Nur ein Benutzername — kein Passw",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
